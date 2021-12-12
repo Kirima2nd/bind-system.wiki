@@ -24,9 +24,9 @@ public OnPlayerConnect(playerid)
 }
 
 // You can use this for adding another action
-public Bind_OnKeyPressed(playerid, PlayerBind:slot, keys)
+public Bind_OnKeyPressed(playerid, PlayerBind:slot, string:action[])
 {
-    if (keys & KEY_CTRL_BACK)
+    if (slot == g_iBindIds[playerid])
     {
         // Do something
         printf("Player %s(%d) want to suicide", ReturnPlayerName(playerid), playerid);
